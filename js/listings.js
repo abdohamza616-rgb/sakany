@@ -12,6 +12,7 @@ function showHomes() {
   // نعمل كارت لكل سكن
   list.innerHTML = result.map(h => `
     <div class="card">
+      ${h.images ? photo(h.images[0] || "") : ""}
       <h2>${safe(h.title)}</h2>
       <p class="price">${h.price} جنيه في الشهر</p>
       <p>النوع: ${safe(h.type)}</p>

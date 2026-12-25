@@ -9,6 +9,7 @@ if (!home) {
   // الخريطة من جوجل باسم المنطقة
   const map = "https://www.google.com/maps?output=embed&q=" + encodeURIComponent(home.area);
   box.innerHTML = `
+    ${(home.images || []).map(photo).join("")}
     <h1>${safe(home.title)}</h1>
     <p class="price">${home.price} جنيه في الشهر</p>
     <p>النوع: ${safe(home.type)}</p>
