@@ -7,7 +7,29 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>إضافة سكن</h1>
+  <nav>
+    <a href="index.html">سكّني</a>
+    <a href="listings.html">السكنات</a>
+    <a href="add.html">أضف سكن</a>
+  </nav>
+  <main>
+    <h1>أضف سكن</h1>
+    <form id="addForm">
+      <label>العنوان <input id="title" required></label>
+      <label>السعر في الشهر (جنيه) <input type="number" id="price" min="1" required></label>
+      <label>النوع
+        <select id="type">
+          <option>سرير</option>
+          <option>أوضة</option>
+          <option>شقة</option>
+        </select>
+      </label>
+      <label>المنطقة <input id="area" required></label>
+      <label>رقم التليفون <input type="tel" id="phone" pattern="01[0-9]{9}" title="11 رقم ويبدأ بـ 01" required></label>
+      <label>الوصف <textarea id="description" required></textarea></label>
+      <button class="btn">نشر الإعلان</button>
+    </form>
+  </main>
   <script src="js/data.js"></script>
   <script src="js/add.js"></script>
 </body>

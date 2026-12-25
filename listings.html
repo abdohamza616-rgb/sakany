@@ -7,7 +7,26 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>السكنات المتاحة</h1>
+  <nav>
+    <a href="index.html">سكّني</a>
+    <a href="listings.html">السكنات</a>
+    <a href="add.html">أضف سكن</a>
+  </nav>
+  <main>
+    <h1>السكنات المتاحة</h1>
+    <div class="filters">
+      <label>أقصى سعر <input type="number" id="maxPrice" min="0"></label>
+      <label>النوع
+        <select id="type">
+          <option value="">الكل</option>
+          <option>سرير</option>
+          <option>أوضة</option>
+          <option>شقة</option>
+        </select>
+      </label>
+    </div>
+    <div id="list" class="grid"></div>
+  </main>
   <script src="js/data.js"></script>
   <script src="js/listings.js"></script>
 </body>
