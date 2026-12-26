@@ -7,14 +7,19 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">سكّني</a>
-    <a href="listings.html">السكنات</a>
-    <a href="add.html">أضف سكن</a>
-  </nav>
+  <header>
+    <nav>
+      <a href="index.html">🏠 سكّني</a>
+      <a href="listings.html">السكنات</a>
+      <a href="add.html">أضف سكن</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+  </header>
   <main>
     <h1>أضف سكن</h1>
     <form id="addForm">
+      <fieldset>
+      <legend>بيانات السكن</legend>
       <label>العنوان <input id="title" required></label>
       <label>السعر في الشهر (جنيه) <input type="number" id="price" min="1" required></label>
       <label>النوع
@@ -24,13 +29,25 @@
           <option>شقة</option>
         </select>
       </label>
-      <label>المنطقة <input id="area" required></label>
+      <label>المنطقة <input id="area" list="areas" placeholder="مثال: أرض سلطان، المنيا" required></label>
       <label>رقم التليفون <input type="tel" id="phone" pattern="01[0-9]{9}" title="11 رقم ويبدأ بـ 01" required></label>
       <label>الوصف <textarea id="description" required></textarea></label>
       <label>صور السكن (لحد 3 صور) <input type="file" id="images" accept="image/*" multiple></label>
+      <datalist id="areas">
+        <option value="أرض سلطان، المنيا"></option>
+        <option value="حي جنوب، المنيا"></option>
+        <option value="المنيا الجديدة"></option>
+      </datalist>
+      <label class="check"><input type="checkbox" required> البيانات دي صحيحة</label>
       <button class="btn">نشر الإعلان</button>
+          </fieldset>
     </form>
   </main>
+  <footer id="contact">
+    <p><strong>سكّني</strong>: مشروع طلابي</p>
+    <p>للتواصل: <a href="mailto:info@example.com">info@example.com</a></p>
+    <p><small>&copy; 2026 Sakany</small></p>
+  </footer>
   <script src="js/data.js"></script>
   <script src="js/add.js"></script>
 </body>
